@@ -4,6 +4,8 @@ MadhvaNidhi is a priest-friendly landscape Android app for Madhva-sampradaya dai
 
 Developed by **Human Centric Works** — [hcworks.in](https://hcworks.in). Made with love in Hospet.
 
+Developed by Holagundi Works · [office@hcworks.in](mailto:office@hcworks.in) · Made in Hosapete 🇮🇳
+
 ## Application
 
 - Android application ID: `in.hcworks.madhvanidhi`
